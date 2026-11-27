@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #09090b;
+  --bg-surface: #121216;
+  --bg-panel: #18181e;
+  --bg-card: #1e1e26;
+  --border: #272732;
+  --gold: #f1b844;
+  --gold-soft: #fde68a;
+  --ink: #f4f4f7;
+  --muted: #9494a6;
+}
+
+body {
+  background-color: #09090b;
+  color: #f4f4f7;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #272732;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f50;
+}
+
+/* Modern Card Classes */
+.trade-card {
+  background-color: #121216;
+  border: 1px solid #272732;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+}
+
+.trade-card-glow {
+  background: linear-gradient(145deg, #18181e, #121216);
+  border: 1px solid #3a3a4c;
+  box-shadow: 0 8px 30px -4px rgba(241, 184, 68, 0.12);
+  border-radius: 16px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #ffffff 10%, #fde68a 60%, #f1b844 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Mobile tap button feedback */
+.mobile-touch-target {
+  min-height: 44px;
+}
